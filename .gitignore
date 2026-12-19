@@ -1,1 +1,9 @@
 .venv/
+__pycache__/
+.pytest_cache/
+lake/
+infra/.terraform/
+infra/build/
+*.tfstate*
+*.tfvars
+tfplan
