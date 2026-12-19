@@ -1,0 +1,8 @@
+pandas==2.3.3
+pyarrow==26.0.1
+awswrangler==3.19.0
+boto3==1.45.5
+duckdb==2.0.1
+pytest==9.2.0
+moto[s3,glue]
+botocore[crt]
